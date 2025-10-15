@@ -175,27 +175,3 @@ Most methods have no docstrings explaining what they do or what the parameters m
 def handle_offers(self, receipt, offers, catalog):
     """Apply all applicable special offers and add discounts to the receipt."""
 ```
-
----
-
-## What I'd Fix First
-
-If I had limited time, here's the order I'd tackle things:
-
-1. **Fix the division bug** (15 minutes) - it's breaking calculations
-2. **Extract offer calculation logic** (4-6 hours) - biggest improvement to code quality
-3. **Add input validation** (1-2 hours) - prevent bugs before they happen
-4. **Replace magic numbers** (1 hour) - quick win for readability
-5. **Add type hints** (2 hours) - helps catch issues early
-
-The refactoring to Strategy pattern is the most important after fixing the bug. It would reduce the complexity significantly and make the code much easier to maintain.
-
----
-
-## Testing Notes
-
-The test coverage is now 100% after adding the new tests with the help of LLMs. Main gaps:
-- No tests for invalid inputs (negative quantities, null values)
-- No tests for extreme values (very large quantities, prices)
-
-These would be good to add if we implement input validation.
